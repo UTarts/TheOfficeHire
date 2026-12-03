@@ -5,7 +5,7 @@ const NAV_LINKS = [
   { label: 'Home', to: '/' },
   { label: 'For Employers', to: '/employers' },
   { label: 'For Job Seekers', to: '/job-seekers' },
-  { label: 'Opportunities', to: '/opportunities' },
+  { label: 'Social Media & PR', to: '/opportunities' },
   { label: 'How It Works', to: '/how-it-works' },
   { label: 'About', to: '/about' },
   { label: 'Contact', to: '/contact' },
@@ -57,7 +57,7 @@ export default function Footer() {
             </p>
             <div className="space-y-3">
               <a
-                href="mailto:hello@theofficehire.com"
+                href="mailto:contact@theofficehire.com"
                 className="block text-body text-white/70 hover:text-white transition-colors duration-200"
               >
                 contact@theofficehire.com
@@ -74,8 +74,44 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* CTA */}
-          <div className="md:col-span-3 flex md:justify-end md:items-end">
+          {/* Socials & CTA */}
+          <div className="md:col-span-3 flex flex-col justify-between gap-8 md:items-end">
+            <div className="md:text-right">
+              <p className="text-label-sm uppercase tracking-[0.18em] text-white/40 mb-5">
+                Follow Us
+              </p>
+              <div className="flex flex-col gap-3 md:items-end">
+                <a
+                  href="https://www.linkedin.com/company/the-office-hire/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="The Office Hire on LinkedIn"
+                  className="group inline-flex items-center gap-2.5 text-body text-white/70 hover:text-white transition-colors duration-200"
+                >
+                  <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                  <span>LinkedIn</span>
+                  <ArrowUpRight size={15} strokeWidth={1.5} className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </a>
+                <a
+                  href="https://www.instagram.com/theofficehire/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="The Office Hire on Instagram"
+                  className="group inline-flex items-center gap-2.5 text-body text-white/70 hover:text-white transition-colors duration-200"
+                >
+                  <svg className="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                  </svg>
+                  <span>Instagram</span>
+                  <ArrowUpRight size={15} strokeWidth={1.5} className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                </a>
+              </div>
+            </div>
+
             <Link
               to="/contact"
               className="group inline-flex items-center gap-2 text-body text-white hover:text-white/80 transition-colors duration-200"

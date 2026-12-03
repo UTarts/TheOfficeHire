@@ -236,6 +236,29 @@ export default function Contact() {
                         Serving Delhi NCR &amp; Global Clients
                       </p>
                     </div>
+                    <div className="pt-6 border-t border-black/10">
+                      <p className="text-label uppercase tracking-[0.15em] text-grey mb-3">
+                        Socials
+                      </p>
+                      <div className="flex flex-wrap gap-3">
+                        <a
+                          href="https://www.linkedin.com/company/the-office-hire/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="px-4 py-2 border border-black/20 text-label uppercase tracking-[0.12em] font-medium text-black hover:bg-black hover:text-white hover:border-black transition-all duration-200"
+                        >
+                          LinkedIn ↗
+                        </a>
+                        <a
+                          href="https://www.instagram.com/theofficehire/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="px-4 py-2 border border-black/20 text-label uppercase tracking-[0.12em] font-medium text-black hover:bg-black hover:text-white hover:border-black transition-all duration-200"
+                        >
+                          Instagram ↗
+                        </a>
+                      </div>
+                    </div>
                   </div>
                 </Reveal>
               </div>
